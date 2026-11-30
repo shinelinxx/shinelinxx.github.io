@@ -1,0 +1,1120 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>2026 纯 ITIN 申请美国信用卡完整最优攻略路线</title>
+  <style>
+    :root {
+      --bg: #f4f6f9;
+      --surface: #ffffff;
+      --surface-soft: #f8fafc;
+      --text: #0f172a;
+      --text-secondary: #334155;
+      --text-muted: #64748b;
+      --border: #e2e8f0;
+      --primary: #1d4ed8;
+      --primary-soft: #eff6ff;
+      --navy: #0f172a;
+      --navy-2: #1e293b;
+      --emerald: #047857;
+      --emerald-bg: #ecfdf5;
+      --emerald-border: #a7f3d0;
+      --amber: #b45309;
+      --amber-bg: #fffbeb;
+      --amber-border: #fde68a;
+      --crimson: #b91c1c;
+      --crimson-bg: #fef2f2;
+      --crimson-border: #fecaca;
+      --indigo: #4338ca;
+      --indigo-bg: #eef2ff;
+      --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.05);
+      --shadow-md: 0 4px 14px rgba(15, 23, 42, 0.07);
+      --radius: 14px;
+      --radius-sm: 9px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.68;
+      font-size: 15px;
+    }
+
+    /* Hero */
+    .hero {
+      background: linear-gradient(135deg, var(--navy) 0%, var(--navy-2) 60%, #1e3a8a 100%);
+      color: #f8fafc;
+      padding: 28px 18px 24px;
+    }
+    .hero-inner {
+      max-width: 1040px;
+      margin: 0 auto;
+    }
+    .hero-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.01em;
+    }
+    .pill-hero {
+      background: rgba(255, 255, 255, 0.14);
+      color: #e2e8f0;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+    }
+    .pill-accent {
+      background: rgba(16, 185, 129, 0.2);
+      color: #a7f3d0;
+      border: 1px solid rgba(16, 185, 129, 0.35);
+    }
+    .hero h1 {
+      margin: 0 0 8px;
+      font-size: clamp(22px, 4.2vw, 32px);
+      line-height: 1.28;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+    }
+    .hero-sub {
+      margin: 0 0 16px;
+      color: #cbd5e1;
+      font-size: 14px;
+      max-width: 780px;
+    }
+    .hero-tldr {
+      background: rgba(15, 23, 42, 0.45);
+      border: 1px solid rgba(148, 163, 184, 0.28);
+      border-left: 4px solid #38bdf8;
+      border-radius: var(--radius-sm);
+      padding: 12px 14px;
+      font-size: 13.5px;
+      color: #e2e8f0;
+    }
+    .hero-actions {
+      margin-top: 14px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 13px;
+      border-radius: 8px;
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      background: rgba(255, 255, 255, 0.1);
+      color: #f8fafc;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      text-decoration: none;
+      transition: background 0.15s ease;
+    }
+    .btn:hover { background: rgba(255, 255, 255, 0.2); }
+    .btn-light {
+      background: var(--surface);
+      color: var(--text);
+      border-color: var(--border);
+    }
+    .btn-light:hover { background: var(--surface-soft); }
+
+    /* Sticky Nav */
+    .sticky-nav {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+      box-shadow: var(--shadow-sm);
+    }
+    .nav-scroll {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 9px 14px;
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+    .nav-scroll::-webkit-scrollbar { display: none; }
+    .nav-link {
+      flex: 0 0 auto;
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text-secondary);
+      text-decoration: none;
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      transition: all 0.15s ease;
+    }
+    .nav-link:hover { border-color: #93c5fd; color: var(--primary); }
+    .nav-link.active {
+      background: var(--primary);
+      color: #ffffff;
+      border-color: var(--primary);
+    }
+
+    /* Main Container */
+    .container {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 20px 14px 48px;
+    }
+    section {
+      margin-bottom: 24px;
+      scroll-margin-top: 64px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+      box-shadow: var(--shadow-sm);
+    }
+    .section-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 14px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border);
+    }
+    .section-head h2 {
+      margin: 0;
+      font-size: clamp(18px, 3vw, 22px);
+      line-height: 1.3;
+      color: var(--navy);
+    }
+    .stage-tag {
+      font-size: 12px;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 999px;
+      background: var(--primary-soft);
+      color: var(--primary);
+    }
+
+    h3 {
+      margin: 18px 0 10px;
+      font-size: 16px;
+      color: var(--navy);
+    }
+    p { margin: 8px 0; color: var(--text-secondary); }
+    ul, ol { margin: 8px 0; padding-left: 20px; color: var(--text-secondary); }
+    li { margin-bottom: 6px; }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.88em;
+      background: #f1f5f9;
+      padding: 1px 5px;
+      border-radius: 5px;
+      color: #0f172a;
+    }
+
+    /* Badges */
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 2px 8px;
+      border-radius: 6px;
+      font-size: 11.5px;
+      font-weight: 700;
+      vertical-align: middle;
+    }
+    .badge-danger { background: var(--crimson-bg); color: var(--crimson); border: 1px solid var(--crimson-border); }
+    .badge-warn { background: var(--amber-bg); color: var(--amber); border: 1px solid var(--amber-border); }
+    .badge-ok { background: var(--emerald-bg); color: var(--emerald); border: 1px solid var(--emerald-border); }
+    .badge-info { background: var(--indigo-bg); color: var(--indigo); border: 1px solid #c7d2fe; }
+
+    /* Callouts */
+    .callout {
+      border-radius: var(--radius-sm);
+      padding: 12px 14px;
+      margin: 12px 0;
+      font-size: 14px;
+    }
+    .callout-danger { background: var(--crimson-bg); border: 1px solid var(--crimson-border); border-left: 4px solid var(--crimson); }
+    .callout-warn { background: var(--amber-bg); border: 1px solid var(--amber-border); border-left: 4px solid var(--amber); }
+    .callout-info { background: var(--primary-soft); border: 1px solid #bfdbfe; border-left: 4px solid var(--primary); }
+    .callout-ok { background: var(--emerald-bg); border: 1px solid var(--emerald-border); border-left: 4px solid var(--emerald); }
+    .callout-title { font-weight: 700; margin-bottom: 4px; display: block; color: var(--navy); }
+
+    /* Visual Roadmap Timeline */
+    .roadmap-grid {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 10px;
+      margin: 14px 0 18px;
+    }
+    @media (max-width: 860px) {
+      .roadmap-grid { grid-template-columns: 1fr; }
+    }
+    .rm-card {
+      position: relative;
+      display: block;
+      text-decoration: none;
+      color: inherit;
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--primary);
+      border-radius: var(--radius-sm);
+      padding: 12px;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+    .rm-card:hover { transform: translateY(-2px); box-shadow: var(--shadow-md); }
+    .rm-step { font-size: 11px; font-weight: 700; color: var(--primary); text-transform: uppercase; }
+    .rm-title { font-size: 14px; font-weight: 700; color: var(--navy); margin: 3px 0; }
+    .rm-time { font-size: 12px; color: var(--text-muted); margin-bottom: 6px; }
+    .rm-desc { font-size: 12.5px; color: var(--text-secondary); line-height: 1.5; }
+
+    /* Tables */
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      margin: 12px 0;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 620px;
+      font-size: 13.5px;
+      background: var(--surface);
+    }
+    th, td {
+      padding: 10px 12px;
+      text-align: left;
+      vertical-align: top;
+      border-bottom: 1px solid var(--border);
+    }
+    th {
+      background: #f1f5f9;
+      color: var(--navy);
+      font-weight: 700;
+      white-space: nowrap;
+    }
+    tr:last-child td { border-bottom: none; }
+    tr:hover td { background: #f8fafc; }
+
+    /* Filter Bar */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 10px 0;
+    }
+    .filter-btn {
+      padding: 5px 11px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface-soft);
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--text-secondary);
+      cursor: pointer;
+    }
+    .filter-btn.active {
+      background: var(--navy);
+      color: #ffffff;
+      border-color: var(--navy);
+    }
+
+    /* Two-column grid for cards */
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+      margin: 10px 0;
+    }
+    @media (max-width: 720px) {
+      .grid-2 { grid-template-columns: 1fr; }
+      .card { padding: 15px; }
+    }
+    .mini-card {
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 13px;
+    }
+    .mini-card h4 { margin: 0 0 6px; font-size: 14.5px; color: var(--navy); }
+
+    /* Checklist */
+    .progress-wrap {
+      background: #e2e8f0;
+      border-radius: 999px;
+      height: 10px;
+      overflow: hidden;
+      margin: 8px 0 12px;
+    }
+    .progress-bar {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, #059669, #10b981);
+      transition: width 0.25s ease;
+    }
+    .check-group { margin-bottom: 14px; }
+    .check-group-title {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--primary);
+      margin-bottom: 6px;
+    }
+    .check-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      padding: 8px 10px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      margin-bottom: 6px;
+      background: var(--surface);
+      cursor: pointer;
+      transition: background 0.12s ease;
+    }
+    .check-item:hover { background: var(--surface-soft); }
+    .check-item input {
+      margin-top: 3px;
+      width: 16px;
+      height: 16px;
+      accent-color: var(--emerald);
+      flex-shrink: 0;
+    }
+    .check-item.checked span {
+      text-decoration: line-through;
+      color: var(--text-muted);
+    }
+
+    /* FAQ Accordion */
+    details.faq-item {
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      margin-bottom: 8px;
+      background: var(--surface);
+      overflow: hidden;
+    }
+    details.faq-item summary {
+      padding: 12px 14px;
+      font-weight: 700;
+      font-size: 14.5px;
+      color: var(--navy);
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+    details.faq-item summary::-webkit-details-marker { display: none; }
+    details.faq-item summary::after {
+      content: "＋";
+      font-size: 15px;
+      color: var(--text-muted);
+      flex-shrink: 0;
+    }
+    details.faq-item[open] summary::after { content: "－"; }
+    details.faq-item[open] summary { border-bottom: 1px solid var(--border); background: var(--surface-soft); }
+    .faq-body { padding: 12px 14px; font-size: 14px; color: var(--text-secondary); }
+
+    footer {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 0 14px 40px;
+      font-size: 12.5px;
+      color: var(--text-muted);
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="hero-badges">
+        <span class="pill pill-accent">2026 年 11 月实测校准版</span>
+        <span class="pill pill-hero">仅 ITIN · 无 SSN 适用</span>
+        <span class="pill pill-hero">公开脱敏分享版</span>
+      </div>
+      <h1>2026 纯 ITIN 申请美国信用卡完整最优攻略路线</h1>
+      <p class="hero-sub">从零基建、首卡破冰、Chase 5/24 收割到 AmEx 进阶与风控生死红线（整合 2026–2027 最新条款与实测 DP）</p>
+      <div class="hero-tldr">
+        <strong>核心结论先行：</strong>截至 <strong>2026 年底</strong>，仅凭 <strong>ITIN（无 SSN）</strong> 依然可以合规走通完整美卡体系，拿下 Chase、AmEx、Capital One 头部神卡。但 2026 年风控已全面收紧（CMRA 商业信箱封杀、短记录盲冲 Recon 杀全家、自动化工具封禁、多张高端卡 2026–2027 改版），唯一高胜率最优路径是：<strong>搭稳合规基建 → 低门槛首卡挂钩信报 → 保护 Chase 5/24 槽位 → 稳步切入 AmEx 与进阶银行</strong>。
+      </div>
+      <div class="hero-actions">
+        <a class="btn" href="#checklist">✅ 前往准备清单</a>
+        <a class="btn" href="#bank-matrix">🏦 银行红黑榜</a>
+        <button class="btn" id="copyBtn" type="button">📋 复制分享链接</button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="sticky-nav" aria-label="阶段导航">
+    <div class="nav-scroll">
+      <a class="nav-link active" href="#roadmap">全景路线</a>
+      <a class="nav-link" href="#stage0">阶段 0 · 基建</a>
+      <a class="nav-link" href="#stage1">阶段 1 · 首卡破冰</a>
+      <a class="nav-link" href="#stage2">阶段 2 · Chase 5/24</a>
+      <a class="nav-link" href="#stage3">阶段 3 · AmEx &amp; 红黑榜</a>
+      <a class="nav-link" href="#stage4">阶段 4 · 红线 &amp; FAQ</a>
+      <a class="nav-link" href="#checklist">准备清单</a>
+    </div>
+  </nav>
+
+  <main class="container">
+    <!-- 全景路线图 -->
+    <section id="roadmap" class="card">
+      <div class="section-head">
+        <h2>全景路线图（0 → 24 个月）</h2>
+        <span class="stage-tag">5 阶段节奏总览</span>
+      </div>
+
+      <div class="roadmap-grid">
+        <a class="rm-card" href="#stage0">
+          <div class="rm-step">Stage 0 · 申卡前</div>
+          <div class="rm-title">基建四件套</div>
+          <div class="rm-time">准备期</div>
+          <div class="rm-desc">ITIN 保活 + 真实住宅地址 + 合规美号 + 美区 Checking</div>
+        </a>
+        <a class="rm-card" href="#stage1">
+          <div class="rm-step">Stage 1 · 0→1</div>
+          <div class="rm-title">首卡破冰立信</div>
+          <div class="rm-time">第 0–6 个月</div>
+          <div class="rm-desc">Capital One / BoA / Discover 或 AmEx GT，控 Utilization 1%–9%</div>
+        </a>
+        <a class="rm-card" href="#stage2">
+          <div class="rm-step">Stage 2 · 黄金期</div>
+          <div class="rm-title">吃满 Chase 5/24</div>
+          <div class="rm-time">第 6–18 个月</div>
+          <div class="rm-desc">CFF(免FTF) → CSP → Hyatt/IHG → Boundless 满12月转栗子</div>
+        </a>
+        <a class="rm-card" href="#stage3">
+          <div class="rm-step">Stage 3 · 拓展期</div>
+          <div class="rm-title">AmEx 与进阶大行</div>
+          <div class="rm-time">第 12–24 个月+</div>
+          <div class="rm-desc">Green→Gold→Platinum / Aspire + Citi / Barclays / US Bank</div>
+        </a>
+        <a class="rm-card" href="#stage4">
+          <div class="rm-step">Stage 4 · 长期</div>
+          <div class="rm-title">长期风控与养护</div>
+          <div class="rm-time">持续持有</div>
+          <div class="rm-desc">真实消费 + 自有账户全额还款 + 每 3 年报税保活 ITIN</div>
+        </a>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>阶段</th>
+              <th>时间窗口</th>
+              <th>核心目标</th>
+              <th>推荐首选手牌</th>
+              <th>关键风控里程碑</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>阶段 0</strong></td>
+              <td>申卡前准备</td>
+              <td>备齐合规四件套</td>
+              <td>IRS ITIN 核验 + 真实住宅地址 + ENC/Mint 美号 + BoA/HSBC/C1 Checking</td>
+              <td>远离 ATMB 等 CMRA 地址；确认护照与 CP565 拼写完全一致</td>
+            </tr>
+            <tr>
+              <td><strong>阶段 1</strong></td>
+              <td>第 0–6 个月</td>
+              <td>0→1 建立三大信报与 FICO</td>
+              <td>Capital One（Savor/QS/Secured）、BoA、Discover it、或 AmEx GT</td>
+              <td>首卡挂钩 ITIN；账单出账前将 Utilization 控在 1%–9%</td>
+            </tr>
+            <tr>
+              <td><strong>阶段 2</strong></td>
+              <td>第 6–18 个月</td>
+              <td>吃满 Chase 5/24 黄金槽位</td>
+              <td>CFF（免 FTF）→ CSP → Hyatt / IHG Premier / Boundless（转栗子卡）</td>
+              <td>满 12 个月信报再冲高阶卡；切忌短记录盲冲商业卡硬打 Recon</td>
+            </tr>
+            <tr>
+              <td><strong>阶段 3</strong></td>
+              <td>第 12–24 个月+</td>
+              <td>拓展 AmEx 与其他大行</td>
+              <td>AmEx 个人系（按家族顺序）/ Hilton Aspire / Citi / Barclays</td>
+              <td>严守 2026–2027 AmEx 新规（禁脚本、MR 手动归集、FHR 2 晚）</td>
+            </tr>
+            <tr>
+              <td><strong>阶段 4</strong></td>
+              <td>长期持有</td>
+              <td>稳健回血、零杀全家</td>
+              <td>真实日常消费 + 自有 Checking 自动全额还款</td>
+              <td>禁第三方代还（BP）、禁加密交易所中转还款、每 3 年报税保活</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 阶段 0 -->
+    <section id="stage0" class="card">
+      <div class="section-head">
+        <h2>阶段 0：必备基础设施四件套</h2>
+        <span class="stage-tag">决定能否活过第一年</span>
+      </div>
+      <p>纯 ITIN 玩家 80% 的拒卡与首年关户，并非信用分不够，而是死在基础设施不合规。动手申第一张卡前，请逐项核验以下四件套。</p>
+
+      <h3>1. ITIN 核验与保活（每 3 年报税铁律） <span class="badge badge-info">IRS 官方条款</span></h3>
+      <ul>
+        <li><strong>基本原则</strong>：ITIN（格式 <code>9XX-XX-XXXX</code>）由美国国税局（IRS）签发。拿到 <strong>CP565 确认信</strong> 后务必留存高清扫描件（Capital One、Discover、Chase、AmEx 身份核验均可能需要上传）。</li>
+        <li><strong>IRS 滚动 3 年过期规则</strong>：若一个 ITIN 在<strong>连续三个纳税年度</strong>内未出现在任何一份已提交的美国联邦税表（如 Form 1040-NR）上，将在第 3 个未报税年度的 <strong>12 月 31 日自动过期</strong>。</li>
+        <li><strong>常见误区</strong>：仅凭 ITIN 开立银行账户、持有信用卡或收到 1099 表格，<strong>均不算作“在联邦税表上使用”</strong>，无法阻止 ITIN 过期。建议每隔 2–3 年按合规口径报税保活；若已过期需通过 <strong>Form W-7</strong> 续期（常规约 7 周，报税季或海外递交约 9–11 周）。</li>
+      </ul>
+
+      <h3>2. 真实美区住宅地址 <span class="badge badge-danger">2026 最高危红线</span></h3>
+      <div class="callout callout-danger">
+        <span class="callout-title">⚠️ 2026 严正警示：CMRA 商业信箱（如 Anytime Mailbox / ATMB 等）已成为高危雷区！</span>
+        美国银行普遍接入 USPS 的 <strong>CMRA</strong> 数据库识别商业代收信箱。<strong>2026 年 11 月实测预警</strong>：AmEx 已出现多起使用 ATMB 等转运地址导致<strong>全卡交易静默 Decline（App 与邮件无任何 Fraud 提醒）</strong>的案例，客服明确提示标记为「非物理住宅地址」；Chase、Citi、U.S. Bank 同样大概率直接拒卡或索要水电/网费/租约证明。
+      </div>
+      <ul>
+        <li><strong>首选方案</strong>：在美亲友的<strong>真实独栋/公寓物理住宅地址</strong>（可稳定代收平信与实体卡，并协助出具地址证明或银行对账单落地）。</li>
+        <li><strong>地址一致性铁律</strong>：ITIN 信息、美区 Checking 账单地址、信用卡申请地址必须完全一致，切忌短期频繁跨州改址。</li>
+        <li><strong>居住与邮寄分离</strong>：保持 Residential Address 不动，卡片获批后按银行合规流程通过客服单独添加临时/海外邮寄地址（如 AmEx 老卡可通过 Online Chat 添加 External Mailing Address 走 DHL 寄出）。</li>
+      </ul>
+
+      <h3>3. 美区手机号（2026 合规保号与收码） <span class="badge badge-warn">2026 运营商洗牌</span></h3>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>运营商方案</th>
+              <th>2026 实测定位</th>
+              <th>月费参考</th>
+              <th>优势与适用场景</th>
+              <th>注意事项 / 避坑点</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>ENC Mobile（迎客移动）</strong></td>
+              <td><span class="badge badge-ok">国内云玩保号首选</span></td>
+              <td>约 $3/月起</td>
+              <td>支持国内顺丰实体卡或 eSIM，<strong>中国境内可直接激活无风控</strong>，免费开 Wi-Fi Calling，支持微信/支付宝与中文客服</td>
+              <td>偶发短信轻微延迟；不在 2027-02 起 AmEx 商卡话费报销白名单内</td>
+            </tr>
+            <tr>
+              <td><strong>Mint Mobile</strong></td>
+              <td><strong>高频通话 / 报销备选</strong></td>
+              <td>$10–$15/月促销</td>
+              <td>Wi-Fi Calling 稳定；<strong>位列 2027-02-17 起 AmEx 商业卡话费报销官方白名单</strong></td>
+              <td>需提前确认设备 eSIM 兼容性与合规激活环境</td>
+            </tr>
+            <tr>
+              <td><strong>Ultra Mobile</strong></td>
+              <td>备选白名单卡</td>
+              <td>$3/月（PayGo）起</td>
+              <td>位列 2027-02 起 AmEx 商卡白名单，实体卡收码通用</td>
+              <td>社区偶有国内余额异常扣空反馈，Prepaid 套餐不享部分信用卡手机险</td>
+            </tr>
+            <tr>
+              <td><strong>Tello / Helium / 1PSIM / Google Fi / GV</strong></td>
+              <td><span class="badge badge-danger">2026 新户避雷名单</span></td>
+              <td>—</td>
+              <td>—</td>
+              <td>① <strong>Tello</strong> 国内难激活易砍单，且 <strong>2027-02-17 起移出 AmEx 商卡白名单</strong>；② <strong>Helium</strong> 免费套餐已于 <strong>2026-06-11 停服</strong>；③ <strong>1PSIM</strong> 难开 Wi-Fi Calling 且携号转出极难；④ <strong>Google Fi</strong> 国内难激活易封号；⑤ <strong>Google Voice</strong> 为 VOIP 号，多数银行拒发验证码</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>4. 美区 Checking 银行账户（入金与还款生命线）</h3>
+      <div class="grid-2">
+        <div class="mini-card">
+          <h4>HSBC US（汇丰美国 Premier） <span class="badge badge-ok">云居民首选</span></h4>
+          <p>已有内地/香港汇丰 Premier 可国内远程合规见证开户，支持全球同名免费实时互转（Global Transfers），流水干净，是最省心的美元资金中枢。</p>
+        </div>
+        <div class="mini-card">
+          <h4>Bank of America（BoA）</h4>
+          <p>赴美携护照、地址证明与 ITIN 信网点开立最稳；早期护照开户（中国居住+美国邮寄）可致电索取纸质 <strong>W-9</strong> 回寄补绑 ITIN。</p>
+        </div>
+        <div class="mini-card">
+          <h4>Capital One 360 / Charles Schwab</h4>
+          <p>C1 360 配合 C1 信用卡体验极佳（建议有信报后再网申）；嘉信国际版达标后可作美元资金停泊与 ACH 还款调度。</p>
+        </div>
+        <div class="mini-card">
+          <h4>首年防冻结铁律 <span class="badge badge-danger">禁区</span></h4>
+          <p>前 3–6 个月严禁大额快进快出、严禁频繁收陌生人 Zelle、严禁长期用加密货币交易所（如 Kraken）ACH 入金仅作还卡通道（2026 实测 SoFi 等直接关户）。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 阶段 1 -->
+    <section id="stage1" class="card">
+      <div class="section-head">
+        <h2>阶段 1：0 → 1 首卡破冰与信用分建立</h2>
+        <span class="stage-tag">第 0–6 个月</span>
+      </div>
+      <p>唯一目标：<strong>低阻力拿下第 1 张（最多第 2 张）能向 Experian、Equifax、TransUnion 准确上报 ITIN 的信用卡，稳妥熬过前 6 期账单生成 FICO 信用分。</strong></p>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>破冰路径</th>
+              <th>推荐卡种</th>
+              <th>申请方式</th>
+              <th>ITIN 填法与核验</th>
+              <th>核心优势</th>
+              <th>局限与注意事项</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>路线 A：Capital One</strong><br><span class="badge badge-ok">最稳通用首选</span></td>
+              <td>Savor / Quicksilver / Platinum Secured</td>
+              <td>官网 Pre-Approval 软拉预审 → 网申</td>
+              <td>SSN 栏填 9 位 ITIN；可能需传护照与 CP565</td>
+              <td>零记录可先预审不伤信报；同步上报三大信报局并挂钩 ITIN</td>
+              <td>押金卡需存 $49–$200；批卡常一次性 Hard Pull 三家信报局</td>
+            </tr>
+            <tr>
+              <td><strong>路线 B：AmEx GT</strong><br><span class="badge badge-info">海外卡快车道</span></td>
+              <td>Hilton 无年费 / Blue Cash Everyday / Green</td>
+              <td>持港/英/加/澳 AmEx 满 3 个月走 GT 通道</td>
+              <td>可走无 SSN/ITIN 路径或电联核验护照地址</td>
+              <td>无需美国信用记录即可直接批高额度无押金卡</td>
+              <td><strong>短板</strong>：GT 默认不挂 ITIN（客服通常不补录），需配 C1/Discover 绑定 ITIN</td>
+            </tr>
+            <tr>
+              <td><strong>路线 C：BoA</strong></td>
+              <td>Customized Cash Rewards（无押金/Secured）</td>
+              <td>强烈建议美国实体网点（In-Branch）</td>
+              <td>携带护照、ITIN 信、地址证明人工录入</td>
+              <td>配合 BoA Checking 存砖（$5K–$10K+）可直接拿无押金卡</td>
+              <td>纯远程网申无 SSN 极易系统报错或拒卡</td>
+            </tr>
+            <tr>
+              <td><strong>路线 D：Discover it</strong></td>
+              <td>Discover it Cash Back / Secured</td>
+              <td>官网直申（2026 实测 4 月新户有直批）</td>
+              <td>SSN 栏填 ITIN；大概率需上传 CP565 与护照</td>
+              <td>首年双倍返现、无年费、国内刷卡兼容性好</td>
+              <td>初始额度偏低（常 $500 起步）；核验材料严禁 P 图</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="callout callout-ok">
+        <span class="callout-title">养出 720+ FICO 的黄金控账单法 &amp; 2026 查信报通道</span>
+        1. <strong>1%–9% Utilization 控账单</strong>：每月保持小额真实消费，在<strong>出账单日（Statement Closing Date）前 2–3 天</strong>手动还掉大部分欠款，仅留总额度的 <strong>1%–9%</strong> 出账单，随后 Due Date 前 Autopay 全额还清。<br>
+        2. <strong>ITIN 查三大信报（2026 最新）</strong>：<strong>TransUnion</strong> 部分 ITIN 已可直接注册（或用 Credit Karma 核对 TU/EQ 概况）；<strong>Experian</strong> 可通过 Credit.com 合作入口查看账户数与 Hard Pull，或邮寄材料索取免费年度纸质信报核对 ITIN 绑定。
+      </div>
+    </section>
+
+    <!-- 阶段 2 -->
+    <section id="stage2" class="card">
+      <div class="section-head">
+        <h2>阶段 2：信报成型 &amp; Chase 5/24 黄金收割期</h2>
+        <span class="stage-tag">第 6–18 个月</span>
+      </div>
+      <div class="callout callout-info">
+        <span class="callout-title">为什么必须先把槽位留给 Chase？</span>
+        Chase 执行全美最严格的 <strong>5/24 铁律</strong>：过去 24 个月内新开任意银行个人信用卡总数 ≥5 张即秒拒。常规建议主卡记录满 <strong>12 个月（FICO 720+）</strong>再冲（若第 6–9 月试水，可先开 Chase Checking 搬砖申 Freedom Rise / Flex），节奏控制在 <strong>每 3 个月 1 张</strong>（遵循 2/30 原则）。
+      </div>
+
+      <h3>2026–2027 Chase 核心申卡顺序与最新条款校准</h3>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>顺位</th>
+              <th>推荐卡种</th>
+              <th>定位与核心价值</th>
+              <th>2026–2027 最新条款校准（必看）</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>第 1 张</strong></td>
+              <td><strong>Freedom Flex (CFF)</strong> 或 <strong>Freedom Unlimited (CFU)</strong></td>
+              <td>零年费日常主力、积累可合并 UR 积分</td>
+              <td><span class="badge badge-ok">利好</span> <strong>CFF 自 2026-09-20 起正式免除境外交易手续费（FTF）</strong>，境外刷季度 5x 不再被 3% 手续费反噬。</td>
+            </tr>
+            <tr>
+              <td><strong>第 2 张</strong></td>
+              <td><strong>Chase Sapphire Preferred (CSP)</strong></td>
+              <td>$95 年费 UR 积分转点总开关</td>
+              <td><span class="badge badge-warn">变动</span> ① 2026-10-01 起转 Hyatt 调整为 <strong>4:3</strong>；② <strong>2026-11-19 起新增国泰航空与澳航 1:1 转点</strong>（国泰官宣 2027-01-05 起上调伙伴奖励表，自营标准票不变）。</td>
+            </tr>
+            <tr>
+              <td><strong>第 3 张</strong></td>
+              <td><strong>Marriott Bonvoy Boundless</strong> → <strong>升级栗子卡</strong></td>
+              <td>$95 年费万豪卡，<strong>满血 PP 终极跳板</strong></td>
+              <td><span class="badge badge-info">核心策略</span> C1 Venture X 已于 2026-02-01 砍副卡 PP（改收 $125/人）与免费带人！Boundless 持满 <strong>12 个月且额度 ≥$10,000</strong>（可从其他 Chase 个人卡挪额度）即可致电升级 <strong>The Ritz-Carlton（$450 年费 - $300 航司杂费 - 85K 房券 ≈ 负年费）</strong>，保留免费副卡独立 PP 与无限带 2 人。</td>
+            </tr>
+            <tr>
+              <td><strong>第 4 张</strong></td>
+              <td><strong>World of Hyatt</strong> 或 <strong>IHG One Rewards Premier</strong></td>
+              <td>高性价比酒店长持卡</td>
+              <td>① <strong>IHG Premier 2026-10 改版</strong>：新户年费涨至 <strong>$150</strong>（老户 2027 续费生效），<strong>保留积分住三送一</strong>，周年券升至 <strong>50K（可补分）</strong>，新增 $100 餐饮（$25/季）及<strong>单笔航司直购满 $250 返 $100</strong>，移除 $50 UA TravelBank 且默认降为金卡。<br>② <strong>Hyatt 2027 改版</strong>：FN 可叠加 GoH/套房券，2027 新晋环球客积分房免停车改为 60N 可选券。</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="callout callout-danger">
+        <span class="callout-title">⚠️ Chase 2026 风控红线：严禁短记录盲冲商业卡 + 连续强行 Recon</span>
+        信用历史不足 2 年且存款不厚的新户，切忌轻信 App 内 Pre-approved 横幅盲冲 CIC/CIP 等商业卡，更忌被拒后反复致电 Recon 死磕——「短历史 + 密集 Inquiry + 多次强行 Recon」极易触发人工深度 Review 直接<strong>连环杀全家</strong>。另外，Chase App 首页默认折叠第 6 张及之后的卡片，抽屉卡务必全部开启实时交易提醒。
+      </div>
+    </section>
+
+    <!-- 阶段 3 -->
+    <section id="stage3" class="card">
+      <div class="section-head">
+        <h2>阶段 3：AmEx 全家桶 &amp; 银行 ITIN 红黑榜</h2>
+        <span class="stage-tag">第 12–24 个月+</span>
+      </div>
+
+      <h3>1. AmEx 申卡顺序与 2026–2027 六大最新红线</h3>
+      <ul>
+        <li><strong>家族顺序（Family Language）</strong>：MR 签账卡按 <strong>Green → Gold → Platinum</strong> 依次申请（先申 Platinum 大概率永久失去前两者开卡礼）；酒店联名首选 <strong>Hilton Honors Aspire</strong>（$550 年费：不限等级 FN + 半年 $200 Resort + 季度 $50 航司 + 钻卡；2026 实操注意：Resort 不可退预付价多不触发，建议订可取消房型联系酒店提前扣远期押金；季度 $50 充 UA TravelBank 仍有效；日本区希尔顿禁 FN 给他人入住）。</li>
+        <li><strong>弹窗（Pop-up Jail）</strong>：弹窗无开卡礼时切勿硬申，保持现有 AmEx 真实日常消费间隔 1–3 个月再试。</li>
+      </ul>
+
+      <div class="grid-2">
+        <div class="mini-card">
+          <h4>1. 禁自动化脚本 / AI Agent <span class="badge badge-danger">2026-11-16 新规</span></h4>
+          <p>AmEx 明确禁止未授权 AI Agent、脚本及第三方批量领 Offer 工具，违者可致返现作废、MR 追回或杀全家。所有 Offer 必须在官方 App 手动领取。</p>
+        </div>
+        <div class="mini-card">
+          <h4>2. 新开 MR 卡积分不再默认合并 <span class="badge badge-warn">2026-10-15 起</span></h4>
+          <p>新开 MR 卡会建立独立 Rewards Account；关卡或转点前务必进入 <strong>Manage Connections</strong> 手动关联归集，防止误删积分。</p>
+        </div>
+        <div class="mini-card">
+          <h4>3. FHR 报销改 2 晚起步 <span class="badge badge-warn">2027-01-01 起</span></h4>
+          <p>个人/商白每年 $600 酒店报销（半年 $300，新增 Airbnb Luxe）自 2027-01-01 起要求 FHR 须连住 ≥2 晚才触发报销（1 晚仍享礼遇但不报销）。</p>
+        </div>
+        <div class="mini-card">
+          <h4>4. 强制开启 Pay Over Time <span class="badge badge-warn">2027-02-01 起</span></h4>
+          <p>合资格卡片将自动开启分期，务必在后台锁死 Autopay 为 <strong>Statement Balance（全额自动还款）</strong>，防高额利息。</p>
+        </div>
+        <div class="mini-card">
+          <h4>5. FR 与 4506-C 应对法则</h4>
+          <p>触发 FR 时优先直接 Link 余额最充足的 2 家本人美区银行账户；严禁互挂主副卡连坐、FR 未过强行复活或退订套现（被杀后 Uber Cash 作废且无法再被加为副卡）。</p>
+        </div>
+        <div class="mini-card">
+          <h4>6. 客服自动注册 Voice ID <span class="badge badge-info">2026-11 起</span></h4>
+          <p>致电客服会自动注册声纹，<strong>严禁他人代打</strong>；合规家庭成员协助时按 <code>1</code> 退出 Voice ID 防声纹交叉风控。</p>
+        </div>
+      </div>
+
+      <h3 id="bank-matrix">2. 主流银行 ITIN 接纳度红黑榜（2026 实测）</h3>
+      <div class="filter-bar" role="group" aria-label="按友好度筛选">
+        <button class="filter-btn active" data-filter="all" type="button">全部银行 (9)</button>
+        <button class="filter-btn" data-filter="high" type="button">🟢 高度友好</button>
+        <button class="filter-btn" data-filter="cond" type="button">🟡 条件/受限支持</button>
+        <button class="filter-btn" data-filter="hard" type="button">🔴 极难/不推荐</button>
+      </div>
+      <div class="table-wrap">
+        <table id="bankTable">
+          <thead>
+            <tr>
+              <th>友好度分级</th>
+              <th>发卡行</th>
+              <th>2026 ITIN 政策与申请通道</th>
+              <th>核心注意事项与避坑提示</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr data-tier="high">
+              <td><span class="badge badge-ok">🟢 高度友好</span></td>
+              <td><strong>Capital One</strong></td>
+              <td>官网直申 + 软拉预审（SSN 栏填 ITIN）</td>
+              <td>纯 ITIN 最佳破冰行；VX 已于 2026-02 砍副卡与免费带人</td>
+            </tr>
+            <tr data-tier="high">
+              <td><span class="badge badge-ok">🟢 高度友好</span></td>
+              <td><strong>American Express</strong></td>
+              <td>官网直申（填 ITIN）或海外卡 <strong>Global Transfer</strong></td>
+              <td>审批门槛亲民但<strong>事后风控最严</strong>；绝不用 ATMB 地址与自动脚本</td>
+            </tr>
+            <tr data-tier="high">
+              <td><span class="badge badge-ok">🟢 高度友好</span></td>
+              <td><strong>Chase</strong></td>
+              <td>官网直申或网点（填 ITIN）</td>
+              <td>严格受 <strong>5/24</strong> 与 <strong>1 年信报长度</strong> 约束；有 Checking 加分显著</td>
+            </tr>
+            <tr data-tier="high">
+              <td><span class="badge badge-ok">🟢 友好破冰</span></td>
+              <td><strong>Discover</strong></td>
+              <td>官网直申（填 ITIN，常需补传 CP565 与护照）</td>
+              <td>适合 0→1 破冰，首年双倍返现，初始额度偏低</td>
+            </tr>
+            <tr data-tier="cond">
+              <td><span class="badge badge-warn">🟡 条件支持</span></td>
+              <td><strong>Bank of America</strong></td>
+              <td><strong>强烈建议实体网点</strong>（纯网申无 SSN 易报错）</td>
+              <td>配 BoA Checking 搬砖批卡率高；早期护照户可纸质 W-9 补绑 ITIN</td>
+            </tr>
+            <tr data-tier="cond">
+              <td><span class="badge badge-warn">🟡 条件支持</span></td>
+              <td><strong>Citi</strong></td>
+              <td>支持官网或网点（填 ITIN，含 Secured 卡）</td>
+              <td><strong>2026 实测绑 Apple Pay 极易触发 Fraud/收平信解封</strong>；Retention 仅电联</td>
+            </tr>
+            <tr data-tier="cond">
+              <td><span class="badge badge-warn">🟡 条件支持</span></td>
+              <td><strong>Barclays</strong></td>
+              <td>支持官网直申（填 ITIN）</td>
+              <td>对薄信报与近期新卡数保守（类 6/24 软规则），建议信报满 1 年后申</td>
+            </tr>
+            <tr data-tier="cond">
+              <td><span class="badge badge-warn">🟡 受限支持</span></td>
+              <td><strong>U.S. Bank</strong></td>
+              <td>常规无押金卡受限，主要走<strong>押金卡</strong>或先建 Checking</td>
+              <td><strong>首登防锁号</strong>：用 12 位账号 + ITIN 后 4 位注册，勿点 <code>I don't have...</code>（错 5 次锁账）</td>
+            </tr>
+            <tr data-tier="hard">
+              <td><span class="badge badge-danger">🔴 极难/不推荐</span></td>
+              <td><strong>Wells Fargo / 多数区域小行</strong></td>
+              <td>多数网申强制要求 SSN（偶见肉身网点特例）</td>
+              <td>纯云居民投入产出比极低，前期无需浪费 Hard Pull</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 阶段 4 -->
+    <section id="stage4" class="card">
+      <div class="section-head">
+        <h2>阶段 4：生死红线与高频 FAQ</h2>
+        <span class="stage-tag">长期稳健持有</span>
+      </div>
+
+      <h3>六条绝对不可触碰的生死红线</h3>
+      <div class="grid-2">
+        <div class="callout callout-danger" style="margin:0;">
+          <span class="callout-title">1. 绝不用第三方/他人代还（BP 杀全家头号杀手）</span>
+          所有还款必须 100% 来自<strong>本人同名美区 Checking 账户</strong>（推荐开启官方 Autopay），严禁地下换汇或陌生人代还。
+        </div>
+        <div class="callout callout-danger" style="margin:0;">
+          <span class="callout-title">2. 绝不滥用「退订/退货套现报销」</span>
+          AmEx 对 Resy、Oura、酒店退订 Clawback 与杀全家极严；Amazon 刚需退货若涉 MR Offer 务必退回 Gift Card Balance。
+        </div>
+        <div class="callout callout-warn" style="margin:0;">
+          <span class="callout-title">3. 绝不「额度循环刷爆（Credit Cycling）」</span>
+          如 $500 额度卡切忌单月刷满→还款→再刷满反复循环，极易被判定洗钱或套现关户。
+        </div>
+        <div class="callout callout-warn" style="margin:0;">
+          <span class="callout-title">4. 绝不拿完开卡礼立刻变“零消费死卡”</span>
+          尤其是 AmEx 与 Chase 高阶卡，拿完 SUB 后建议每月保留少量真实刚需消费维持画像。
+        </div>
+        <div class="callout callout-info" style="margin:0;">
+          <span class="callout-title">5. 内地绑外卡支付限额与连刷风控</span>
+          AmEx 自 2026-11 起支持绑支付宝与微信；微信新号/护照号年限额收紧至 <strong>¥15,000</strong>（超 ¥200 收 3%）；支付宝忌短时连刷多笔等额小额。
+        </div>
+        <div class="callout callout-danger" style="margin:0;">
+          <span class="callout-title">6. 严禁伪造材料与私聊代办</span>
+          切勿购买假水电账单/假税表或将护照/ITIN/验证码交付陌生人，后果为不可逆永久拉黑。
+        </div>
+      </div>
+
+      <h3>高频 FAQ（纯 ITIN 新手必问）</h3>
+      <details class="faq-item" open>
+        <summary>Q1：拿到 ITIN 后，需要等多久才能申第一张美国信用卡？</summary>
+        <div class="faq-body">收到 IRS 纸质 <strong>CP565 确认信</strong> 确认号码生效即可。部分玩家拿到 ITIN 当月即通过 Capital One Pre-Approval 预审拿下首卡；如果刚下号系统偶发查无此号，等待 1–2 个月再试（或优先用 Capital One / Discover）通常即可通过。</div>
+      </details>
+      <details class="faq-item">
+        <summary>Q2：AmEx Global Transfer (GT) 和 Capital One 首卡，到底先走哪个？</summary>
+        <div class="faq-body"><strong>已持有港/英/加/澳等海外 AmEx 满 3 个月</strong>：可同步推进——用 GT 快速拿高额度 AmEx 美卡攒信用长度，同时用 ITIN 申请无年费 Capital One（或 Discover），确保三家信报局准确挂上 ITIN，为满 1 年后进军 Chase 铺路。<br><strong>无海外 AmEx</strong>：直接从 <strong>Capital One Pre-Approval</strong> 起步，最稳、零折腾。</div>
+      </details>
+      <details class="faq-item">
+        <summary>Q3：ITIN 申请信用卡被要求补材料（Verification），常见需要准备什么？</summary>
+        <div class="faq-body">最常见三件套：① <strong>有效护照照片页</strong>；② <strong>IRS CP565 ITIN 确认信</strong>；③ <strong>近 60 天内的美区住宅地址证明</strong>（如本人美区 Checking 银行对账单 PDF，清晰显示本人姓名与美区住宅地址）。所有文件务必原件高清拍照/官方 PDF，姓名与地址与申请表 100% 一致。</div>
+      </details>
+      <details class="faq-item">
+        <summary>Q4：没有美国收入，申请表里的 Annual Income 怎么填？</summary>
+        <div class="faq-body">银行评估的是你的<strong>全球合法可支配年收入</strong>（折算为美元填写，包含中国内地/海外的合规税前工资、奖金、投资分红等，满 21 岁且合理可支配的家庭收入亦可按条款计入）。<strong>切忌盲目虚报天文数字</strong>，一旦触发 AmEx FR 或收入核验需存款/账单/税表佐证。</div>
+      </details>
+      <details class="faq-item">
+        <summary>Q5：为什么 2026 年不再把 Capital One Venture X 当作首选 Priority Pass 神卡？</summary>
+        <div class="faq-body">Capital One 已于 <strong>2026 年 2 月 1 日</strong> 正式缩水 Venture X 贵宾厅权益：免费副卡不再享有任何休息室权限（须另付 $125/年/人），主卡不再免费带人（Cap1 Lounge 成人 $45/次、PP 约 $35/人，除非年刷 $75,000）。相比之下，<strong>Chase Marriott Boundless 养满 12 个月且额度 ≥ $10,000 后升级栗子卡</strong>，净成本更低且仍保留免费副卡独立 PP 与无限次免费带 2 人。</div>
+      </details>
+      <details class="faq-item">
+        <summary>Q6：未来如果拿到 SSN，之前用 ITIN 积累的信用记录和信用卡会作废吗？</summary>
+        <div class="faq-body"><strong>不会作废！</strong> 拿到 SSN 后，先向 IRS 通知合并税务记录（不再续期 ITIN），再逐一联系各发卡行将账户税号由 ITIN 更新为 SSN，并向 Experian、Equifax、TransUnion 提交合并请求，原有信用长度、额度与良好还款记录均可无缝承接。</div>
+      </details>
+    </section>
+
+    <!-- 准备清单 -->
+    <section id="checklist" class="card">
+      <div class="section-head">
+        <h2>可勾选准备与自检清单</h2>
+        <div style="display:flex;align-items:center;gap:8px;">
+          <span class="stage-tag" id="progressText">已完成 0 / 10</span>
+          <button class="btn btn-light" id="resetChecklistBtn" type="button" style="padding:4px 10px;font-size:12px;">重置</button>
+        </div>
+      </div>
+      <div class="progress-wrap"><div class="progress-bar" id="progressBar"></div></div>
+
+      <div class="check-group">
+        <div class="check-group-title">阶段 0 · 合规基建四件套</div>
+        <label class="check-item"><input type="checkbox" data-id="c1" /><span>留存 IRS CP565 高清扫描件，核对姓名拼音/出生日期与护照 100% 一致</span></label>
+        <label class="check-item"><input type="checkbox" data-id="c2" /><span>落实真实美区物理住宅地址（非 ATMB 等 CMRA 商业信箱），统一三端地址</span></label>
+        <label class="check-item"><input type="checkbox" data-id="c3" /><span>办妥合规美区手机号（ENC Mobile / Mint / Ultra）并开启 Wi-Fi Calling</span></label>
+        <label class="check-item"><input type="checkbox" data-id="c4" /><span>开立本人同名美区 Checking（HSBC US / BoA 等），前半年严禁异常大额/陌生人 Zelle</span></label>
+      </div>
+
+      <div class="check-group">
+        <div class="check-group-title">阶段 1–2 · 首卡破冰与 Chase 5/24</div>
+        <label class="check-item"><input type="checkbox" data-id="c5" /><span>通过 Capital One Pre-Approval（或配合 AmEx GT）拿下首卡并确认三大信报挂钩 ITIN</span></label>
+        <label class="check-item"><input type="checkbox" data-id="c6" /><span>执行 1%–9% Utilization 控账单法 + Autopay 全额还款，稳步养出 720+ FICO</span></label>
+        <label class="check-item"><input type="checkbox" data-id="c7" /><span>满 12 个月信报按「CFF → CSP → Boundless(满1年转栗子) → Hyatt/IHG」收割 Chase 5/24</span></label>
+      </div>
+
+      <div class="check-group">
+        <div class="check-group-title">阶段 3–4 · AmEx 新规与长期风控</div>
+        <label class="check-item"><input type="checkbox" data-id="c8" /><span>AmEx 遵循 Green → Gold → Platinum 顺序；2026-10-15 后新开卡手动归集 MR 池</span></label>
+        <label class="check-item"><input type="checkbox" data-id="c9" /><span>全部 Offer 仅在官方 App 手动领取（0 脚本），Pay Over Time 锁死全额自动还款</span></label>
+        <label class="check-item"><input type="checkbox" data-id="c10" /><span>设置日历提醒：每 2–3 年按合规口径提交美国联邦税表（Form 1040-NR）保活 ITIN</span></label>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="card" style="padding:16px;">
+      <strong>合规与免责声明（更新至 2026-11-30）</strong>
+      <ol style="margin:6px 0 0;padding-left:18px;">
+        <li><strong>信息时效与性质</strong>：本文基于截至 2026 年 11 月 30 日的 IRS 公开指引、各发卡行官方条款及公开社区实测 DP 整理，仅供跨境金融知识科普与规划参考，不构成任何税务、法律、移民或投资建议。</li>
+        <li><strong>动态条款说明</strong>：信用卡开卡礼、年费结构、报销细则及银行审批/风控政策（含 <code>YMMV</code> 个案差异）可能随时调整，实操前请以发卡行官网最新 Terms &amp; Conditions 及专业 CPA 意见为准。</li>
+        <li><strong>安全底线</strong>：请务必通过各银行官方 App 与官网自行操作申请、领 Offer、还款与核验，切勿使用未授权自动化脚本或将个人证件、卡号、CVV、密码及验证码交付第三方。</li>
+      </ol>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      // 1. Copy share link
+      var copyBtn = document.getElementById('copyBtn');
+      if (copyBtn) {
+        copyBtn.addEventListener('click', function () {
+          var url = window.location.href;
+          function done() {
+            copyBtn.textContent = '✓ 已复制链接';
+            setTimeout(function () { copyBtn.textContent = '📋 复制分享链接'; }, 1800);
+          }
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(url).then(done, function () { fallback(); });
+          } else { fallback(); }
+          function fallback() {
+            var i = document.createElement('input');
+            i.value = url;
+            document.body.appendChild(i);
+            i.select();
+            document.execCommand('copy');
+            document.body.removeChild(i);
+            done();
+          }
+        });
+      }
+
+      // 2. Bank table filter
+      var filterBtns = document.querySelectorAll('.filter-btn');
+      var rows = document.querySelectorAll('#bankTable tbody tr');
+      filterBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          filterBtns.forEach(function (b) { b.classList.remove('active'); });
+          btn.classList.add('active');
+          var tier = btn.getAttribute('data-filter');
+          rows.forEach(function (r) {
+            r.style.display = (tier === 'all' || r.getAttribute('data-tier') === tier) ? '' : 'none';
+          });
+        });
+      });
+
+      // 3. Interactive checklist with localStorage persistence
+      var STORAGE_KEY = 'itin_roadmap_2026_checklist_v1';
+      var checkboxes = document.querySelectorAll('#checklist input[type="checkbox"]');
+      var progressBar = document.getElementById('progressBar');
+      var progressText = document.getElementById('progressText');
+      var resetBtn = document.getElementById('resetChecklistBtn');
+
+      function loadState() {
+        try { return JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}'); }
+        catch (e) { return {}; }
+      }
+      function saveState(st) {
+        try { localStorage.setItem(STORAGE_KEY, JSON.stringify(st)); } catch (e) {}
+      }
+      function updateUI() {
+        var total = checkboxes.length;
+        var done = 0;
+        var st = {};
+        checkboxes.forEach(function (cb) {
+          var id = cb.getAttribute('data-id');
+          st[id] = cb.checked;
+          if (cb.checked) done++;
+          cb.closest('.check-item').classList.toggle('checked', cb.checked);
+        });
+        saveState(st);
+        var pct = total ? Math.round((done / total) * 100) : 0;
+        if (progressBar) progressBar.style.width = pct + '%';
+        if (progressText) progressText.textContent = '已完成 ' + done + ' / ' + total;
+      }
+
+      var saved = loadState();
+      checkboxes.forEach(function (cb) {
+        var id = cb.getAttribute('data-id');
+        if (saved[id]) cb.checked = true;
+        cb.addEventListener('change', updateUI);
+      });
+      updateUI();
+
+      if (resetBtn) {
+        resetBtn.addEventListener('click', function () {
+          checkboxes.forEach(function (cb) { cb.checked = false; });
+          updateUI();
+        });
+      }
+
+      // 4. Scroll spy for sticky nav
+      var navLinks = document.querySelectorAll('.nav-link');
+      var sections = Array.from(navLinks).map(function (a) {
+        return document.querySelector(a.getAttribute('href'));
+      }).filter(Boolean);
+
+      function onScroll() {
+        var pos = window.scrollY + 95;
+        var current = sections[0];
+        sections.forEach(function (sec) {
+          if (sec.offsetTop <= pos) current = sec;
+        });
+        navLinks.forEach(function (a) {
+          a.classList.toggle('active', current && a.getAttribute('href') === '#' + current.id);
+        });
+      }
+      window.addEventListener('scroll', onScroll, { passive: true });
+    })();
+  </script>
+</body>
+</html>
