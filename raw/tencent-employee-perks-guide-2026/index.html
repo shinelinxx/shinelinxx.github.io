@@ -1,0 +1,903 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>腾讯在职员工必薅羊毛全攻略（2026 公开合规版）</title>
+  <style>
+    :root {
+      --bg: #f4f6f9;
+      --surface: #ffffff;
+      --surface-soft: #f8fafc;
+      --text: #0f172a;
+      --text-secondary: #334155;
+      --text-muted: #64748b;
+      --border: #e2e8f0;
+      --primary: #1d4ed8;
+      --primary-soft: #eff6ff;
+      --navy: #0f172a;
+      --navy-2: #1e293b;
+      --emerald: #047857;
+      --emerald-bg: #ecfdf5;
+      --emerald-border: #a7f3d0;
+      --amber: #b45309;
+      --amber-bg: #fffbeb;
+      --amber-border: #fde68a;
+      --crimson: #b91c1c;
+      --crimson-bg: #fef2f2;
+      --crimson-border: #fecaca;
+      --indigo: #4338ca;
+      --indigo-bg: #eef2ff;
+      --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.05);
+      --shadow-md: 0 4px 14px rgba(15, 23, 42, 0.07);
+      --radius: 14px;
+      --radius-sm: 9px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.68;
+      font-size: 15px;
+    }
+
+    /* Hero */
+    .hero {
+      background: linear-gradient(135deg, var(--navy) 0%, var(--navy-2) 55%, #1e3a8a 100%);
+      color: #f8fafc;
+      padding: 28px 18px 24px;
+    }
+    .hero-inner { max-width: 1040px; margin: 0 auto; }
+    .hero-badges { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+    .pill {
+      display: inline-flex; align-items: center; gap: 5px;
+      padding: 3px 10px; border-radius: 999px;
+      font-size: 12px; font-weight: 600; letter-spacing: 0.01em;
+    }
+    .pill-hero { background: rgba(255, 255, 255, 0.14); color: #e2e8f0; border: 1px solid rgba(255, 255, 255, 0.2); }
+    .pill-accent { background: rgba(16, 185, 129, 0.2); color: #a7f3d0; border: 1px solid rgba(16, 185, 129, 0.35); }
+    .pill-warn { background: rgba(239, 68, 68, 0.22); color: #fecaca; border: 1px solid rgba(248, 113, 113, 0.4); }
+    .hero h1 {
+      margin: 0 0 8px;
+      font-size: clamp(22px, 4.2vw, 32px);
+      line-height: 1.28; font-weight: 700; letter-spacing: -0.01em;
+    }
+    .hero-sub { margin: 0 0 16px; color: #cbd5e1; font-size: 14px; max-width: 820px; }
+    .hero-tldr {
+      background: rgba(15, 23, 42, 0.45);
+      border: 1px solid rgba(148, 163, 184, 0.28);
+      border-left: 4px solid #38bdf8;
+      border-radius: var(--radius-sm);
+      padding: 12px 14px;
+      font-size: 13.5px; color: #e2e8f0;
+    }
+    .hero-actions { margin-top: 14px; display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 7px 13px; border-radius: 8px;
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      background: rgba(255, 255, 255, 0.1); color: #f8fafc;
+      font-size: 13px; font-weight: 600; cursor: pointer; text-decoration: none;
+      transition: background 0.15s ease;
+    }
+    .btn:hover { background: rgba(255, 255, 255, 0.2); }
+    .btn-light { background: var(--surface); color: var(--text); border-color: var(--border); }
+    .btn-light:hover { background: var(--surface-soft); }
+
+    /* Sticky Nav */
+    .sticky-nav {
+      position: sticky; top: 0; z-index: 50;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+      box-shadow: var(--shadow-sm);
+    }
+    .nav-scroll {
+      max-width: 1040px; margin: 0 auto; padding: 9px 14px;
+      display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none;
+    }
+    .nav-scroll::-webkit-scrollbar { display: none; }
+    .nav-link {
+      flex: 0 0 auto; padding: 6px 12px; border-radius: 999px;
+      font-size: 13px; font-weight: 600; color: var(--text-secondary);
+      text-decoration: none; background: var(--surface-soft);
+      border: 1px solid var(--border); transition: all 0.15s ease;
+    }
+    .nav-link:hover { border-color: #93c5fd; color: var(--primary); }
+    .nav-link.active { background: var(--primary); color: #ffffff; border-color: var(--primary); }
+
+    /* Container & Card */
+    .container { max-width: 1040px; margin: 0 auto; padding: 20px 14px 48px; }
+    section { margin-bottom: 24px; scroll-margin-top: 64px; }
+    .card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: var(--radius); padding: 20px; box-shadow: var(--shadow-sm);
+    }
+    .section-head {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+      gap: 8px; margin-bottom: 14px; padding-bottom: 10px; border-bottom: 1px solid var(--border);
+    }
+    .section-head h2 { margin: 0; font-size: clamp(18px, 3vw, 22px); line-height: 1.3; color: var(--navy); }
+    .stage-tag {
+      font-size: 12px; font-weight: 700; padding: 3px 10px;
+      border-radius: 999px; background: var(--primary-soft); color: var(--primary);
+    }
+
+    h3 { margin: 18px 0 10px; font-size: 16px; color: var(--navy); }
+    p { margin: 8px 0; color: var(--text-secondary); }
+    ul, ol { margin: 8px 0; padding-left: 20px; color: var(--text-secondary); }
+    li { margin-bottom: 6px; }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.88em; background: #f1f5f9; padding: 1px 5px;
+      border-radius: 5px; color: #0f172a;
+    }
+
+    /* Badges */
+    .badge {
+      display: inline-flex; align-items: center; gap: 4px;
+      padding: 2px 8px; border-radius: 6px;
+      font-size: 11.5px; font-weight: 700; vertical-align: middle;
+    }
+    .badge-danger { background: var(--crimson-bg); color: var(--crimson); border: 1px solid var(--crimson-border); }
+    .badge-warn { background: var(--amber-bg); color: var(--amber); border: 1px solid var(--amber-border); }
+    .badge-ok { background: var(--emerald-bg); color: var(--emerald); border: 1px solid var(--emerald-border); }
+    .badge-info { background: var(--indigo-bg); color: var(--indigo); border: 1px solid #c7d2fe; }
+
+    /* Callouts */
+    .callout { border-radius: var(--radius-sm); padding: 12px 14px; margin: 12px 0; font-size: 14px; }
+    .callout-danger { background: var(--crimson-bg); border: 1px solid var(--crimson-border); border-left: 4px solid var(--crimson); }
+    .callout-warn { background: var(--amber-bg); border: 1px solid var(--amber-border); border-left: 4px solid var(--amber); }
+    .callout-info { background: var(--primary-soft); border: 1px solid #bfdbfe; border-left: 4px solid var(--primary); }
+    .callout-ok { background: var(--emerald-bg); border: 1px solid var(--emerald-border); border-left: 4px solid var(--emerald); }
+    .callout-title { font-weight: 700; margin-bottom: 4px; display: block; color: var(--navy); }
+
+    /* Calendar Grid */
+    .roadmap-grid {
+      display: grid; grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 10px; margin: 14px 0 18px;
+    }
+    @media (max-width: 860px) { .roadmap-grid { grid-template-columns: 1fr; } }
+    .rm-card {
+      display: block; text-decoration: none; color: inherit;
+      background: var(--surface-soft); border: 1px solid var(--border);
+      border-top: 3px solid var(--primary); border-radius: var(--radius-sm);
+      padding: 12px; transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+    .rm-card:hover { transform: translateY(-2px); box-shadow: var(--shadow-md); }
+    .rm-step { font-size: 11px; font-weight: 700; color: var(--primary); text-transform: uppercase; }
+    .rm-title { font-size: 14px; font-weight: 700; color: var(--navy); margin: 3px 0; }
+    .rm-time { font-size: 12px; color: var(--text-muted); margin-bottom: 6px; }
+    .rm-desc { font-size: 12.5px; color: var(--text-secondary); line-height: 1.5; }
+
+    /* Tables */
+    .table-wrap {
+      width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch;
+      border: 1px solid var(--border); border-radius: var(--radius-sm); margin: 12px 0;
+    }
+    table { width: 100%; border-collapse: collapse; min-width: 640px; font-size: 13.5px; background: var(--surface); }
+    th, td { padding: 10px 12px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--border); }
+    th { background: #f1f5f9; color: var(--navy); font-weight: 700; white-space: nowrap; }
+    tr:last-child td { border-bottom: none; }
+    tr:hover td { background: #f8fafc; }
+
+    /* Filter Bar */
+    .filter-bar { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0; }
+    .filter-btn {
+      padding: 5px 11px; border-radius: 999px; border: 1px solid var(--border);
+      background: var(--surface-soft); font-size: 12.5px; font-weight: 600;
+      color: var(--text-secondary); cursor: pointer;
+    }
+    .filter-btn.active { background: var(--navy); color: #ffffff; border-color: var(--navy); }
+
+    /* Two-column grid */
+    .grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin: 10px 0; }
+    @media (max-width: 720px) {
+      .grid-2 { grid-template-columns: 1fr; }
+      .card { padding: 15px; }
+    }
+    .mini-card { background: var(--surface-soft); border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 13px; }
+    .mini-card h4 { margin: 0 0 6px; font-size: 14.5px; color: var(--navy); }
+
+    /* Checklist */
+    .progress-wrap { background: #e2e8f0; border-radius: 999px; height: 10px; overflow: hidden; margin: 8px 0 12px; }
+    .progress-bar { height: 100%; width: 0%; background: linear-gradient(90deg, #059669, #10b981); transition: width 0.25s ease; }
+    .check-group { margin-bottom: 14px; }
+    .check-group-title { font-size: 13px; font-weight: 700; color: var(--primary); margin-bottom: 6px; }
+    .check-item {
+      display: flex; align-items: flex-start; gap: 9px;
+      padding: 8px 10px; border: 1px solid var(--border); border-radius: 8px;
+      margin-bottom: 6px; background: var(--surface); cursor: pointer; transition: background 0.12s ease;
+    }
+    .check-item:hover { background: var(--surface-soft); }
+    .check-item input { margin-top: 3px; flex: 0 0 auto; width: 16px; height: 16px; accent-color: var(--emerald); }
+    .check-item.checked span { text-decoration: line-through; color: var(--text-muted); }
+
+    /* Formula Box */
+    .formula-box {
+      background: #f8fafc; border: 1px dashed #94a3b8; border-radius: var(--radius-sm);
+      padding: 10px 14px; font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 13px; color: var(--navy); margin: 10px 0;
+    }
+
+    footer { max-width: 1040px; margin: 0 auto; padding: 0 14px 40px; color: var(--text-muted); font-size: 12.5px; }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="hero-badges">
+        <span class="pill pill-accent">2026 公开合规版 · 2026-11-30</span>
+        <span class="pill pill-hero">零内网 / 零保密协议码 / 零外链 CDN</span>
+        <span class="pill pill-warn">严守阳光高压线</span>
+      </div>
+      <h1>腾讯在职员工必薅羊毛全攻略（2026 公开合规版）</h1>
+      <p class="hero-sub">银行高端卡与港卡见证、机酒企业挑战、硬核福利防漏领、00700.HK RSU 税汇合规、企业邮箱外部礼遇与个税公积金精算全指南。</p>
+      <div class="hero-tldr">
+        <strong>TL;DR 核心结论：</strong>大厂在职身份的最大隐性红利是<strong>优质白名单信用背书 + 企业级商旅与健康福利 + 高边际税率下的合法节税空间</strong>。按公开政策精细规划，每年可合规省下或增厚 <strong>¥15,000–¥50,000+</strong>。本文 100% 基于国家公开法规、金融机构公告与公开报道整理，<strong>绝不外借协议价、绝不伪造材料、绝不走地下换汇、绝不将工作邮箱绑定私人高危金融账户</strong>。
+      </div>
+      <div class="hero-actions">
+        <button class="btn" id="copyBtn" type="button">📋 复制分享链接</button>
+        <a class="btn" href="#checklist">✅ 跳至防漏领清单</a>
+        <a class="btn" href="#sec6">💰 个税养老金速算</a>
+      </div>
+    </div>
+  </header>
+
+  <nav class="sticky-nav" aria-label="板块导航">
+    <div class="nav-scroll">
+      <a class="nav-link active" href="#overview">全年总览</a>
+      <a class="nav-link" href="#sec1">1. 高端卡 &amp; 港卡</a>
+      <a class="nav-link" href="#sec2">2. 机酒挑战 &amp; 协议价</a>
+      <a class="nav-link" href="#sec3">3. 公开硬核福利</a>
+      <a class="nav-link" href="#sec4">4. RSU 税汇联动</a>
+      <a class="nav-link" href="#sec5">5. 企业邮箱礼遇</a>
+      <a class="nav-link" href="#sec6">6. 个税 &amp; 公积金</a>
+      <a class="nav-link" href="#checklist">防漏领清单</a>
+    </div>
+  </nav>
+
+  <main class="container">
+    <!-- 全年总览 -->
+    <section id="overview" class="card">
+      <div class="section-head">
+        <h2>全年高价值权益行动总览（防漏领日历）</h2>
+        <span class="stage-tag">年化参考 ¥15,000–¥50,000+</span>
+      </div>
+
+      <div class="roadmap-grid">
+        <a class="rm-card" href="#sec6">
+          <div class="rm-step">每年 1–3 月</div>
+          <div class="rm-title">个税年度汇算清缴</div>
+          <div class="rm-time">3–6 月 APP 办理</div>
+          <div class="rm-desc">核对 7 项专项附加扣除、大病医疗与 RSU 股权激励单独计税</div>
+        </a>
+        <a class="rm-card" href="#sec1">
+          <div class="rm-step">日常 / 入职期</div>
+          <div class="rm-title">高端卡团办 &amp; 商保</div>
+          <div class="rm-time">盯紧家属投保窗</div>
+          <div class="rm-desc">大厂白名单团办高端卡、50 万港卡见证、配偶/父母商保配置</div>
+        </a>
+        <a class="rm-card" href="#sec2">
+          <div class="rm-step">出差 / 出行前</div>
+          <div class="rm-title">机酒挑战 &amp; 协议价</div>
+          <div class="rm-time">核对 Rate Rules</div>
+          <div class="rm-desc">合规开通凯悦/希尔顿/万豪挑战，带实体工牌入住</div>
+        </a>
+        <a class="rm-card" href="#sec6">
+          <div class="rm-step">每年 11–12 月</div>
+          <div class="rm-title">年底黄金截止窗</div>
+          <div class="rm-time">12/31 24:00 截止</div>
+          <div class="rm-desc">缴满 ¥12,000 个人养老金（最高省 ¥5,400），盘点体检与公积金</div>
+        </a>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>板块</th>
+              <th>核心红利来源</th>
+              <th>公开合规年化参考价值</th>
+              <th>最高频踩坑 / 红线警示</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>1. 银行高端卡 &amp; 港卡</strong></td>
+              <td>大厂白名单团办、免搬砖/低门槛下卡、50 万远程见证开港卡</td>
+              <td>约 <strong>¥3,000–¥10,000+</strong>/年</td>
+              <td><span class="badge badge-danger">踩坑</span> 招行经典白误换芯触发 18 万消费门槛；轻信非官方中介</td>
+            </tr>
+            <tr>
+              <td><strong>2. 机酒挑战 &amp; 协议价</strong></td>
+              <td>凯悦/希尔顿/万豪公开挑战路径、合规差旅协议价</td>
+              <td>约 <strong>¥3,000–¥15,000+</strong>/年</td>
+              <td><span class="badge badge-danger">高压线</span> 严禁外借协议码或代订牟利；未带实体工牌被按 BAR 补差</td>
+            </tr>
+            <tr>
+              <td><strong>3. 公开硬核员工福利</strong></td>
+              <td>安居免息借款、商业补充医疗（含家属）、5/15 年长期健康险、体检与 EAP</td>
+              <td>节省利息/医疗开销 <strong>数千至数万元</strong></td>
+              <td><span class="badge badge-warn">易漏</span> 错过家属商保年度投保窗；年底体检/EAP 额度过期作废</td>
+            </tr>
+            <tr>
+              <td><strong>4. 00700.HK RSU 税汇</strong></td>
+              <td>股权激励单独计税（延续至 2027-12-31）、外管局 7 号文合规结汇</td>
+              <td>对比并入综合所得省可观税差</td>
+              <td><span class="badge badge-danger">金融红线</span> 严禁地下换汇/对敲/他人代还港美卡（防冻卡与杀全家）</td>
+            </tr>
+            <tr>
+              <td><strong>5. 企业邮箱外部礼遇</strong></td>
+              <td>Apple EPP、车企大厂购车补贴、商超/软件企业认证礼遇</td>
+              <td>购机/购车单次省 <strong>¥1,000–¥10,000+</strong></td>
+              <td><span class="badge badge-danger">致命坑</span> 严禁将工作邮箱绑定私人银行/券商/Apple ID（防离职回收锁死）</td>
+            </tr>
+            <tr>
+              <td><strong>6. 个税 &amp; 公积金精算</strong></td>
+              <td>个人养老金最高省 ¥5,400、7 项专项扣除、深圳租房 80% / 商转公</td>
+              <td>稳定节税 + 降息 <strong>¥5,000–¥30,000+</strong></td>
+              <td><span class="badge badge-warn">规划</span> 打算买房却盲目提光公积金余额，导致贷不满最高额度</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 板块一 -->
+    <section id="sec1" class="card">
+      <div class="section-head">
+        <h2>板块一：大厂白名单银行高端卡 / 团办与港卡见证开户</h2>
+        <span class="stage-tag">2026 避坑版</span>
+      </div>
+      <p>一线互联网头部大厂在商业银行内部普遍属于<strong>最高等级优质单位白名单</strong>。凭借在职证明、社保公积金缴存记录或银行驻园区官方团办通道，往往能跳过常规客户动辄 50 万–100 万的线下搬砖门槛。但 2025–2026 年国内高端卡普遍进入「消费门槛硬性化」周期，切忌盲目跟风旧攻略。</p>
+
+      <div class="filter-bar" role="group" aria-label="银行类型筛选">
+        <button class="filter-btn active" data-filter="all" type="button">全部银行</button>
+        <button class="filter-btn" data-filter="cn" type="button">境内大行高端卡</button>
+        <button class="filter-btn" data-filter="hk" type="button">外资行与港卡见证</button>
+      </div>
+
+      <div class="table-wrap">
+        <table id="bankTable">
+          <thead>
+            <tr>
+              <th>银行与代表卡种</th>
+              <th>2026 官方年费与减免口径</th>
+              <th>大厂白名单进件思路</th>
+              <th>2026 核心避坑要点（必看）</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr data-tier="cn">
+              <td><strong>招商银行</strong><br>经典版白金卡（老户） / 自由人生白等</td>
+              <td>经典白已停发新户；老磁条卡 <strong>1 万永久积分</strong>兑 ¥3,600 年费；<strong>换芯后</strong>变为 <strong>当年消费满 ¥18 万 + 1 万永久积分</strong></td>
+              <td>新户可评估招行大厂薪资/金葵花达标路径或中端商旅白金</td>
+              <td><span class="badge badge-danger">防换芯铁律</span> 原磁条卡未到期失效前，切勿轻易主动激活更换芯片卡！</td>
+            </tr>
+            <tr data-tier="cn">
+              <td><strong>浦发银行</strong><br>美国运通白金卡（AE 白）</td>
+              <td>近年新规/续卡政策显著向 <strong>年度合格消费满 ¥20 万元</strong>倾斜（告别早期纯积分躺平免年费）</td>
+              <td>优质白领/大厂高薪进件或本行资产达标</td>
+              <td><span class="badge badge-warn">量力而行</span> 办卡前精算是否有真实 ¥20 万/年消费体量，切勿硬凑消费</td>
+            </tr>
+            <tr data-tier="cn">
+              <td><strong>建设银行</strong><br>龙卡尊享白金卡（大山白）</td>
+              <td>主卡 <strong>¥1,800/年</strong>（不激活不收）；可用 <strong>40 万龙积分</strong>兑换当年已产生年费（有效消费双倍积分）</td>
+              <td>建行高度青睐头部大厂园区专场团办，可简化常规资产证明</td>
+              <td>无“刷满笔数直接免年费”政策；需配合多倍积分活动攒够 40 万龙积分</td>
+            </tr>
+            <tr data-tier="cn">
+              <td><strong>农业银行</strong><br>尊然白金卡（精粹白）</td>
+              <td>主卡 <strong>¥880/年</strong>（附卡 ¥500/年），新户可用 <strong>10 万农行积分</strong>抵扣；<strong>2024-09-01 前老户</strong>可刷满 30 笔免或 5 万分抵扣（注：¥3,000/年为典藏版）</td>
+              <td>深圳/北上杭等分行常有大厂团办通道，凭在职/社保大幅降门槛</td>
+              <td><span class="badge badge-warn">抢额度</span> Visa 境外返现奖池月初 6 号左右即易耗尽，建议月初尽早消费；留意分行团办配额</td>
+            </tr>
+            <tr data-tier="cn">
+              <td><strong>交通银行</strong><br>标准白金卡（白麒麟）</td>
+              <td>主卡 <strong>¥1,000/年</strong>，次年起可用 <strong>25 万交行积分</strong>兑换（部分团办/新户有首年减免）</td>
+              <td>门槛最灵活的大厂入门商旅白金，园区驻点团办下卡率高</td>
+              <td>适合大厂新人首张全能商旅卡（代驾/贵宾厅/延误险均衡）</td>
+            </tr>
+            <tr data-tier="cn">
+              <td><strong>中国银行</strong><br>高端白金卡系列</td>
+              <td>视具体卡种按官方公告（积分抵扣或资产/消费达标减免）</td>
+              <td>依托大厂代发工资或中行理财达标进件，境外返现活动较丰富</td>
+              <td>适合频繁出境消费/跨境汇款人群；申请前确认目标卡种当期年费细则</td>
+            </tr>
+            <tr data-tier="hk">
+              <td><strong>汇丰中国 · 卓越理财</strong><br>(HSBC Premier)</td>
+              <td>内地账户日均总余额达 <strong>¥50 万元</strong>（或部分大厂发薪专属优惠，以客户经理核实为准）</td>
+              <td>内地达标后<strong>免费见证开立香港汇丰 Premier</strong>，享 Global Transfers 全球同名免费实时互转</td>
+              <td><span class="badge badge-info">一地达标</span> 全球多地 Premier 可豁免管理费；资产跌破 50 万注意月费规则</td>
+            </tr>
+            <tr data-tier="hk">
+              <td><strong>渣打中国 · 优先理财</strong><br>(Standard Chartered Priority)</td>
+              <td>内地日均总资产达标 <strong>¥50 万元</strong></td>
+              <td>支持内地分行合规律师见证开立香港渣打优先理财账户</td>
+              <td>适合作为港卡双备份与外币理财/跨境收付通道</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="callout callout-info">
+        <span class="callout-title">开卡与团办避坑三原则</span>
+        1. <strong>只认官方渠道</strong>：仅通过银行官方 App、实体网点或驻园区持证客户经理办理，绝不向收费中介提供身份证、流水或验证码；<br>
+        2. <strong>算清净成本</strong>：外资行跌破达标线可能产生月度管理费，开户前先确认降级/豁免条款；<br>
+        3. <strong>不留冗余闲置卡</strong>：精选 2–3 张核心卡即可，避免高刚性年费卡反噬现金流。
+      </div>
+    </section>
+
+    <!-- 板块二 -->
+    <section id="sec2" class="card">
+      <div class="section-head">
+        <h2>板块二：机酒企业邮箱挑战与协议价合规用法</h2>
+        <span class="stage-tag">严守阳光高压线</span>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>酒店集团</th>
+              <th>目标高阶会籍</th>
+              <th>公开挑战 / 匹配规则（2026 口径）</th>
+              <th>是否需企业邮箱</th>
+              <th>核心权益与卡点策略</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>凯悦 (World of Hyatt)</strong></td>
+              <td><strong>环球客 (Globalist)</strong></td>
+              <td><strong>大企业挑战</strong>：注册后 <strong>90 天内完成 20 个有效房晚</strong>（常规需 60 晚），每 3 年限 1 次</td>
+              <td><span class="badge badge-warn">需要</span> 官方页面实时校验工作邮箱</td>
+              <td>含金量最高（双早、基础套房升级、免度假村费、嘉宾轩）；达标后常有效至<strong>次次年 2 月底</strong></td>
+            </tr>
+            <tr>
+              <td><strong>希尔顿 (Hilton Honors)</strong></td>
+              <td><strong>钻卡 (Diamond)</strong></td>
+              <td><strong>公开 Status Match</strong>：凭他家高卡+近期入住获 90 天金卡；90 天内付费住满 <strong>6 晚保金 / 12 晚升钻</strong></td>
+              <td>公开 Match 不需要；大企业专享需验证</td>
+              <td>挑战期即享金卡待遇（双早/餐饮额度）；仅官方渠道<strong>付费房</strong>计入（积分房/OTA 不计）</td>
+            </tr>
+            <tr>
+              <td><strong>万豪 (Marriott Bonvoy)</strong></td>
+              <td><strong>白金卡 (Platinum)</strong></td>
+              <td>致电官方客服或指定活动报名：当月剩余天数 + 后续 3 个月内完成 <strong>16 个官方付费房晚</strong></td>
+              <td>常规客服通道不需要</td>
+              <td>全球门店最广、保障双早/酒廊/延迟退房；<strong>11–12 月开挑次年初完成</strong>可锁定近两年有效期</td>
+            </tr>
+            <tr>
+              <td><strong>洲际 (IHG) / 航司商旅</strong></td>
+              <td>钻卡 / 航司高卡</td>
+              <td>关注各集团企业商旅快升活动及三大航/国泰官方大客户挑战通道</td>
+              <td>视具体活动要求</td>
+              <td>仅走官方活动页或公司官方差旅渠道核实，切忌购买二手平台“代刷房/代注册”</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="callout callout-danger">
+        <span class="callout-title">🚨 阳光合规最高级别警告：协议价四条绝对红线（必读）</span>
+        <ol style="margin:6px 0 0;padding-left:18px;">
+          <li><strong>严禁外借、公开传播或倒卖任何企业协议价信息</strong>：发至社交平台、朋友圈、外部群聊或替亲友/陌生人代订牟利，<strong>直接触碰公司诚信与阳光高压线（严重违纪）</strong>，且会导致常旅客账号被永久封号清零积分。</li>
+          <li><strong>严格区分「因公差旅」与「因私休闲」条款</strong>：预订前必看酒店官方页 <strong>Rate Rules（房价条款）</strong>——明确限 Business Travel 的协议价私人度假切勿滥用；允许 Leisure 使用的也仅限本人真实入住。</li>
+          <li><strong>入住必带核验凭证，严禁伪造证明</strong>：前台核验日趋严格，入住务必携带<strong>本人有效实体工牌</strong>并确保可现场收企业邮箱验证邮件，否则酒店有权按当日门市价（BAR）补差；严禁 P 图或使用离职凭证。</li>
+          <li><strong>查询唯一合规路径</strong>：一律通过本人公司官方差旅渠道或酒店官方合规验证入口查询，<strong>本文及任何公开攻略均不提供、不讨论任何具体酒店协议数字代码</strong>。</li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 板块三 -->
+    <section id="sec3" class="card">
+      <div class="section-head">
+        <h2>板块三：腾讯公开硬核福利防漏领清单</h2>
+        <span class="stage-tag">基于官方公开口径</span>
+      </div>
+      <p style="font-size:13.5px;color:var(--text-muted);">*声明：以下内容严格基于腾讯官方公开招聘渠道、「鹅厂黑板报」及主流财经媒体公开发布的福利体系整理，仅供防漏领自查提醒；具体适用范围、职级条件与额度请以本人当期公司官方员工渠道公示为准。</p>
+
+      <div class="grid-2">
+        <div class="mini-card">
+          <h4>1. 安居计划（住房免息借款）</h4>
+          <p>长期推行并多次升级，为符合条件在工作地购置首套自住房的员工提供<strong>免息购房借款</strong>（公开媒体报道最高额度可达 <strong>90 万元</strong>，按所在城市及当期政策执行）。</p>
+          <p><span class="badge badge-ok">防漏领</span> 务必在<strong>签购房合同及办按揭前</strong>通过官方自助渠道核查工龄/职级资格与额度，衔接公积金与商贷节奏。</p>
+        </div>
+        <div class="mini-card">
+          <h4>2. 商业补充医疗 &amp; 5/15 年长期保障</h4>
+          <p>正式员工配置门诊/住院补充商保；<strong>公开报道亮点</strong>：入职满 <strong>5 年</strong>赠予离职后仍可继续持有的长期健康险，满 <strong>15 年</strong>赠予终身健康保障。</p>
+          <p><span class="badge badge-warn">最易漏</span> 务必盯紧入职初期及每年度固定的<strong>配偶 / 子女 / 父母家属团险投保窗口</strong>（团体核保对长辈极其友好），错过需再等一年！</p>
+        </div>
+        <div class="mini-card">
+          <h4>3. 年度体检 &amp; EAP 心理援助</h4>
+          <p>每年提供综合体检及报告解读，并常开放<strong>父母/家属优惠团购体检名额</strong>；EAP 提供 <strong>24 小时保密心理援助热线与一对一咨询</strong>（通常惠及直系家属）。</p>
+          <p><span class="badge badge-info">防过期</span> 尽早预约避免年底扎堆；职场高压或家庭沟通瓶颈时善用免费保密的 EAP 资源。</p>
+        </div>
+        <div class="mini-card">
+          <h4>4. 日常办公、差旅与人文关怀</h4>
+          <p>公开报道包含免费早餐、加班夜宵、合规加班打车、年度特色节日（如孝顺长辈节）关怀礼品等。</p>
+          <p><span class="badge badge-danger">合规底线</span> 所有差旅与交通报销必须基于<strong>真实工作发生</strong>实报实销，严禁虚开、拆分、替他人打车或套现。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 板块四 -->
+    <section id="sec4" class="card">
+      <div class="section-head">
+        <h2>板块四：00700.HK RSU 归属纳税与跨境结汇 / 港美卡合规联动</h2>
+        <span class="stage-tag">税汇双合规</span>
+      </div>
+
+      <h3>1. 上市公司股权激励个税政策（延续至 2027-12-31）</h3>
+      <p>依据<strong>《财政部 税务总局公告 2023 年第 25 号》</strong>、<strong>财税〔2016〕101 号</strong>及<strong>税总征科发〔2021〕69 号</strong>相关规定（<strong>前提：境外上市公司股权激励须按规定向主管税务机关办理备案</strong>），居民个人取得符合规定的上市公司股权激励，在 <strong>2027 年 12 月 31 日前</strong>，不并入当年综合所得，<strong>全额单独适用综合所得税率表</strong>计税：</p>
+      <div class="formula-box">应纳税额 ＝ 股权激励收入 × 适用税率 － 速算扣除数（同一年度两次及以上需合并计税）</div>
+      <p>相当于 RSU 收入从最低 3% 税率档重算，对处于 25%–45% 高边际税率的大厂员工可合法省下可观税差。<strong>⚠️ 汇算提醒</strong>：次年 3–6 月在「个人所得税」App 办理年度汇算清缴时，务必核对股权激励收入处于「单独计税」栏位，<strong>切勿误选「并入综合所得」</strong>，并完整留存<strong>完税凭证</strong>。</p>
+
+      <h3>2. 境外 RSU 变现结汇：外管局「7 号文」 vs 个人 5 万美元额度</h3>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>合规通道</th>
+              <th>法规依据</th>
+              <th>额度限制与适用场景</th>
+              <th>必备合规凭证</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>通道 A：股权激励专用外汇账户（首选）</strong></td>
+              <td>国家外汇管理局<strong>「7 号文」</strong>（汇发〔2012〕7 号）</td>
+              <td>经公司委托的境内代理机构办理外汇登记后汇回结汇——<strong>不占用个人每年等值 5 万美元便利化额度</strong></td>
+              <td>公司 7 号文外汇登记备案材料 + 归属/卖出明细 + <strong>税务完税凭证</strong></td>
+            </tr>
+            <tr>
+              <td><strong>通道 B：个人年度便利化结售汇</strong></td>
+              <td>国家外汇管理局个人外汇管理办法</td>
+              <td>每人每年等值 <strong>5 万美元</strong>便利化额度，限本人合规经常项目/合法自有外汇</td>
+              <td>配合银行真实性审核，资金来源清晰合法</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="callout callout-danger">
+        <span class="callout-title">🚨 四条绝对不可触碰的金融生死红线</span>
+        <ul style="margin:6px 0 0;padding-left:18px;">
+          <li><strong>严禁地下钱庄 / 私下对敲换汇</strong>：上游混入涉诈/涉赌黑钱将直接导致境内银行卡司法冻结（甚至全行断卡）与香港账户永久关户。</li>
+          <li><strong>严禁借用亲友额度“蚂蚁搬家”分拆结售汇</strong>：触发外管局监控将列入「关注名单」并取消后续便利化额度。</li>
+          <li><strong>严禁第三方代还港美信用卡</strong>：还款资金必须 <strong>100% 来自本人同名银行账户</strong>，他人代还极易触发反洗钱导致全行「杀全家」。</li>
+          <li><strong>严守内幕交易静默期（Window Period）</strong>：买卖本公司股票（<code>00700.HK</code>）必须严格遵守财报前静默期与证券交易合规指引。</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 板块五 -->
+    <section id="sec5" class="card">
+      <div class="section-head">
+        <h2>板块五：.tencent.com 企业邮箱外部公开礼遇 &amp; 账号隔离警示</h2>
+        <span class="stage-tag">防离职锁死</span>
+      </div>
+
+      <div class="grid-2">
+        <div class="mini-card">
+          <h4>🍎 Apple EPP（员工优惠计划）</h4>
+          <p>通过企业邮箱验证资格后，购买 Mac、iPad、配件及 AppleCare+ 等可享员工专属折扣（以 Apple EPP 官网实时校验为准）。严禁商业转售或替陌生人代购套利。</p>
+        </div>
+        <div class="mini-card">
+          <h4>🚗 主流车企大厂员工购车礼遇</h4>
+          <p>蔚来、理想、小鹏、比亚迪、特斯拉、问界等常推出大厂购车补贴、选装基金或大额积分。<strong>铁律：务必在下定锁单前验证</strong>，绝大多数车企不支持提车后补申！</p>
+        </div>
+      </div>
+
+      <h3>⚠️ 最高级安全警示：严格隔离「工作邮箱」与「个人高危账号」</h3>
+      <p>一旦离职，企业邮箱会按信息安全制度<strong>在离职当日立即停用并回收</strong>，届时将无法收验证码、找回密码或联系仅认原邮箱的海外客服。</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>账号类别</th>
+              <th>是否允许使用工作邮箱？</th>
+              <th>正确合规做法</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>私人银行、信用卡网银、港美股券商</strong></td>
+              <td><span class="badge badge-danger">🔴 绝对禁止</span></td>
+              <td>100% 绑定<strong>个人长期稳定邮箱</strong>（并开启硬件密钥/App 双重验证）</td>
+            </tr>
+            <tr>
+              <td><strong>个人 Apple ID / iCloud、微信 / 支付宝、密码库</strong></td>
+              <td><span class="badge badge-danger">🔴 绝对禁止</span></td>
+              <td>100% 绑定个人邮箱与个人手机号；工作手机与私人 iCloud 做好隔离</td>
+            </tr>
+            <tr>
+              <td><strong>酒店 / 航司常旅客主账号</strong></td>
+              <td><span class="badge badge-warn">🟡 仅限认证瞬间</span></td>
+              <td>主账号注册/找回一律用<strong>个人邮箱</strong>；仅在参与企业挑战时在「验证栏」临时填入企业邮箱</td>
+            </tr>
+            <tr>
+              <td><strong>Apple EPP / 车企认证 / 一次性外部团购</strong></td>
+              <td><span class="badge badge-ok">🟢 合规使用</span></td>
+              <td>仅用于一次性身份资格校验，下单发票与个人保修绑定优先归集至个人账户</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 板块六 -->
+    <section id="sec6" class="card">
+      <div class="section-head">
+        <h2>板块六：个人养老金 + 7 项专项扣除 + 深圳/一线公积金最优策略</h2>
+        <span class="stage-tag">确定性无痛加薪</span>
+      </div>
+
+      <h3>1. 个人养老金节税全档速算对比表（2026 现行政策）</h3>
+      <p>依据<strong>《财政部 税务总局公告 2024 年第 21 号》</strong>：每年最高缴存 <strong>¥12,000</strong> 在综合所得据实税前扣除；投资收益暂免个税；法定领取时单独按 <strong>3%</strong> 计税。</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>全年应纳税所得额区间（综合所得）</th>
+              <th>边际税率</th>
+              <th>缴满 ¥12,000 当年立省</th>
+              <th>扣 3% 领取税（¥360）后净节税</th>
+              <th>2026 实操决策建议</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>不超过 ¥36,000</td>
+              <td><strong>3%</strong></td>
+              <td>¥360</td>
+              <td><strong>¥0</strong></td>
+              <td><span class="badge badge-danger">不建议</span> 勿为节税盲目锁资金</td>
+            </tr>
+            <tr>
+              <td>¥36,000 – ¥144,000</td>
+              <td><strong>10%</strong></td>
+              <td>¥1,200</td>
+              <td><strong>¥840</strong></td>
+              <td><span class="badge badge-warn">酌情</span> 视自身流动性需求配置</td>
+            </tr>
+            <tr>
+              <td>¥144,000 – ¥300,000</td>
+              <td><strong>20%</strong></td>
+              <td>¥2,400</td>
+              <td><strong>¥2,040</strong></td>
+              <td><span class="badge badge-ok">推荐缴满</span> 净收益确定</td>
+            </tr>
+            <tr>
+              <td>¥300,000 – ¥420,000</td>
+              <td><strong>25%</strong></td>
+              <td>¥3,000</td>
+              <td><strong>¥2,640</strong></td>
+              <td><span class="badge badge-ok">强烈推荐</span> 确定性高</td>
+            </tr>
+            <tr>
+              <td>¥420,000 – ¥660,000</td>
+              <td><strong>30%</strong></td>
+              <td>¥3,600</td>
+              <td><strong>¥3,240</strong></td>
+              <td><span class="badge badge-ok">必薅</span> 当年无风险立省 27%+</td>
+            </tr>
+            <tr>
+              <td>¥660,000 – ¥960,000</td>
+              <td><strong>35%</strong></td>
+              <td>¥4,200</td>
+              <td><strong>¥3,840</strong></td>
+              <td><span class="badge badge-ok">必薅</span> 极高确定性节税</td>
+            </tr>
+            <tr>
+              <td>超过 ¥960,000</td>
+              <td><strong>45%</strong></td>
+              <td><strong>¥5,400</strong></td>
+              <td><strong>¥5,040</strong></td>
+              <td><span class="badge badge-ok">顶格必薅</span> 当年立省 ¥5,400</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="callout callout-warn">
+        <span class="callout-title">⏰ 12 月 31 日 24:00 关键时间红线</span>
+        必须在每年 12 月 31 日前完成本年度资金缴存入账（建议 12 月中旬前操作避开清算拥堵），并导出凭证在「个人所得税」App 填报扣除；资金锁定至法定领取条件，请用中长期闲钱参与。
+      </div>
+
+      <h3>2. 7 项个人所得税专项附加扣除（2026 现行标准）</h3>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>扣除项目</th>
+              <th>2026 现行标准</th>
+              <th>适用条件与最优填报技巧</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>1. 3 岁以下婴幼儿照护</strong></td><td><strong>¥2,000 / 月 / 孩</strong></td><td>夫妻任选一方 100% 或各 50%。<strong>技巧：优先全额放高边际税率方！</strong></td></tr>
+            <tr><td><strong>2. 子女教育</strong></td><td><strong>¥2,000 / 月 / 孩</strong></td><td>3 岁学前至博士全日制；同样优先由<strong>高税率方 100% 扣除</strong></td></tr>
+            <tr><td><strong>3. 赡养老人</strong></td><td><strong>¥3,000 / 月</strong></td><td>父母至少一方满 60 岁；独生独享 ¥3,000，非独生每人最高 ¥1,500（需分摊协议）</td></tr>
+            <tr><td><strong>4. 住房租金</strong></td><td><strong>¥1,500</strong> / ¥1,100 / ¥800</td><td>主要工作城市无自有房且实际租房；<strong>深北上广等为 ¥1,500/月</strong>（与房贷二选一）</td></tr>
+            <tr><td><strong>5. 住房贷款利息</strong></td><td><strong>¥1,000 / 月</strong></td><td>首套房贷利息（≤240 月）；一线城市无房租房 ¥1,500 &gt; 房贷 ¥1,000</td></tr>
+            <tr><td><strong>6. 继续教育</strong></td><td>学历 ¥400/月 · 证书 ¥3,600/年</td><td>境内学历继续教育（≤48 月）或取得国家目录内职业资格证书当年</td></tr>
+            <tr><td><strong>7. 大病医疗</strong></td><td>自付超 ¥1.5 万（<strong>≤¥8 万/年</strong>）</td><td>医保目录内自付部分，本人/配偶/未成年子女可合并于<strong>次年 3–6 月汇算</strong></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>3. 深圳 / 一线城市公积金最优提取与商转公策略（2026 官宣口径）</h3>
+      <div class="grid-2">
+        <div class="mini-card">
+          <h4>💸 阶段性 80% 租房提取红利</h4>
+          <p>深圳官方规定 <strong>2025-11-01 至 2027-10-31</strong> 期间，无房职工租房提取比例阶段性提至当月应缴存额的 <strong>80%</strong>（原 65%）。短期无购房计划者可委托按月提取转活钱。</p>
+        </div>
+        <div class="mini-card">
+          <h4>🏠 2026 贷款额度跃升（最高 351 万）</h4>
+          <p>2026-04-30 起深圳基础最高额升至个人 70 万 / 家庭 130 万；叠加首套 +60%、多子女 +70%（初婚初育 +50%）、保障房 +40%、3 年未提 +10%（最高上浮 170%），<strong>个人最高 189 万 / 家庭最高 351 万</strong>（受余额 <strong>16 倍</strong> 约束）。</p>
+        </div>
+      </div>
+      <div class="callout callout-ok">
+        <span class="callout-title">核心取舍公式与商转公「顺位抵押」</span>
+        1–3 年内有在深买房或商转公计划者<strong>切忌盲目提光余额</strong>！先按 <code>目标公积金贷款额 ÷ 16</code> 倒算必须留存的底仓余额，并权衡「3 年未提取 +10% 上浮」。办理商转公优先确认原商贷行是否为合作行，走<strong>「顺位抵押」</strong>可免大额过桥资金。
+      </div>
+    </section>
+
+    <!-- Checklist -->
+    <section id="checklist" class="card">
+      <div class="section-head">
+        <h2>一页式在职防漏领 Checklist（可勾选保存）</h2>
+        <div style="display:flex;align-items:center;gap:8px;">
+          <span class="stage-tag" id="progressText">已完成 0 / 8</span>
+          <button class="btn btn-light" id="resetChecklistBtn" type="button" style="padding:4px 10px;font-size:12px;">重置</button>
+        </div>
+      </div>
+      <div class="progress-wrap"><div class="progress-bar" id="progressBar"></div></div>
+
+      <div class="check-group">
+        <div class="check-group-title">金融卡片与商旅合规</div>
+        <label class="check-item"><input type="checkbox" data-id="t1" /><span><strong>信用卡体检</strong>：核对年费日与减免门槛（经典白防误换芯；AE 白/大山白核对消费或积分）；按需走官方团办或 50 万港卡见证</span></label>
+        <label class="check-item"><input type="checkbox" data-id="t2" /><span><strong>机酒合规核查</strong>：出行前评估凯悦/希尔顿/万豪挑战；用协议价前必看 Rate Rules 并带实体工牌，绝不外借</span></label>
+      </div>
+
+      <div class="check-group">
+        <div class="check-group-title">公司福利与 RSU 税汇</div>
+        <label class="check-item"><input type="checkbox" data-id="t3" /><span><strong>补充医疗与家属窗</strong>：提交当年门诊/住院理赔，盯紧配偶/子女/父母团险开放窗口，预约父母与本人年度体检</span></label>
+        <label class="check-item"><input type="checkbox" data-id="t4" /><span><strong>长期节点核对</strong>：临近 5 年/15 年司龄或购房前，核查长期健康险与安居计划免息借款政策</span></label>
+        <label class="check-item"><input type="checkbox" data-id="t5" /><span><strong>RSU 税汇留档</strong>：留存每次归属/卖出交割单与完税凭证；资金回流仅走外管局 7 号文专户或本人合规银行通道</span></label>
+      </div>
+
+      <div class="check-group">
+        <div class="check-group-title">邮箱隔离与年底节税冲刺</div>
+        <label class="check-item"><input type="checkbox" data-id="t6" /><span><strong>邮箱安全大扫除</strong>：确保私人银行、券商、Apple ID、常旅客主账号、微信/支付宝 100% 绑定个人长期邮箱</span></label>
+        <label class="check-item"><input type="checkbox" data-id="t7" /><span><strong>大厂礼遇查验</strong>：买苹果设备（Apple EPP）或新能源车下定锁单前，先核实当期官方大厂购车/购机礼遇</span></label>
+        <label class="check-item"><input type="checkbox" data-id="t8" /><span><strong>12/31 前节税与公积金</strong>：边际税率 ≥20% 缴满 ¥12,000 个人养老金；确认 7 项专项扣除；决策公积金 80% 提取或留 16 倍底仓</span></label>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="card" style="padding:16px;">
+      <strong>合规与免责声明（更新至 2026-11-30）</strong>
+      <ol style="margin:6px 0 0;padding-left:18px;">
+        <li><strong>信息来源与时效</strong>：本文基于截至 2026 年 11 月 30 日的国家公开财税与外汇法规（含财政部税务总局公告 2023 年第 25 号、2024 年第 21 号、外管局汇发〔2012〕7 号、深圳市住建局 2025–2026 公积金新政）、各银行/酒店官方公开条款及公开媒体报道整理，不代表任何企业官方立场，亦不构成税务、法律、金融或投资建议。</li>
+        <li><strong>零保密泄露承诺</strong>：本文严格遵循阳光合规原则，未包含任何企业内网地址、内部系统名称、未公开保密制度、酒店协议数字代码或个人隐私信息。具体福利与第三方礼遇请以本人当期公司官方员工渠道及机构最新公告为准。</li>
+        <li><strong>风险自担原则</strong>：涉及大额借贷（安居借款、房贷、商转公）、跨境资金调度、股票交易及高年费信用卡申请前，请结合自身现金流与合规边界审慎决策。</li>
+      </ol>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      // 1. Copy share link
+      var copyBtn = document.getElementById('copyBtn');
+      if (copyBtn) {
+        copyBtn.addEventListener('click', function () {
+          var url = window.location.href;
+          function done() {
+            copyBtn.textContent = '✓ 已复制链接';
+            setTimeout(function () { copyBtn.textContent = '📋 复制分享链接'; }, 1800);
+          }
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(url).then(done, function () { fallback(); });
+          } else { fallback(); }
+          function fallback() {
+            var i = document.createElement('input');
+            i.value = url;
+            document.body.appendChild(i);
+            i.select();
+            document.execCommand('copy');
+            document.body.removeChild(i);
+            done();
+          }
+        });
+      }
+
+      // 2. Bank table filter
+      var filterBtns = document.querySelectorAll('.filter-btn');
+      var rows = document.querySelectorAll('#bankTable tbody tr');
+      filterBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          filterBtns.forEach(function (b) { b.classList.remove('active'); });
+          btn.classList.add('active');
+          var tier = btn.getAttribute('data-filter');
+          rows.forEach(function (r) {
+            r.style.display = (tier === 'all' || r.getAttribute('data-tier') === tier) ? '' : 'none';
+          });
+        });
+      });
+
+      // 3. Interactive checklist with localStorage persistence
+      var STORAGE_KEY = 'tencent_perks_2026_checklist_v1';
+      var checkboxes = document.querySelectorAll('#checklist input[type="checkbox"]');
+      var progressBar = document.getElementById('progressBar');
+      var progressText = document.getElementById('progressText');
+      var resetBtn = document.getElementById('resetChecklistBtn');
+
+      function loadState() {
+        try { return JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}'); }
+        catch (e) { return {}; }
+      }
+      function saveState(st) {
+        try { localStorage.setItem(STORAGE_KEY, JSON.stringify(st)); } catch (e) {}
+      }
+      function updateUI() {
+        var total = checkboxes.length;
+        var done = 0;
+        var st = {};
+        checkboxes.forEach(function (cb) {
+          var id = cb.getAttribute('data-id');
+          st[id] = cb.checked;
+          if (cb.checked) done++;
+          cb.closest('.check-item').classList.toggle('checked', cb.checked);
+        });
+        saveState(st);
+        var pct = total ? Math.round((done / total) * 100) : 0;
+        if (progressBar) progressBar.style.width = pct + '%';
+        if (progressText) progressText.textContent = '已完成 ' + done + ' / ' + total;
+      }
+
+      var saved = loadState();
+      checkboxes.forEach(function (cb) {
+        var id = cb.getAttribute('data-id');
+        if (saved[id]) cb.checked = true;
+        cb.addEventListener('change', updateUI);
+      });
+      updateUI();
+
+      if (resetBtn) {
+        resetBtn.addEventListener('click', function () {
+          checkboxes.forEach(function (cb) { cb.checked = false; });
+          updateUI();
+        });
+      }
+
+      // 4. Scroll spy
+      var navLinks = document.querySelectorAll('.nav-link');
+      var sections = Array.from(navLinks).map(function (a) {
+        return document.querySelector(a.getAttribute('href'));
+      }).filter(Boolean);
+
+      function onScroll() {
+        var pos = window.scrollY + 95;
+        var current = sections[0];
+        sections.forEach(function (sec) {
+          if (sec.offsetTop <= pos) current = sec;
+        });
+        navLinks.forEach(function (a) {
+          a.classList.toggle('active', current && a.getAttribute('href') === '#' + current.id);
+        });
+      }
+      window.addEventListener('scroll', onScroll, { passive: true });
+    })();
+  </script>
+</body>
+</html>
